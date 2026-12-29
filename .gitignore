@@ -1,0 +1,71 @@
+# Python environments
+.venv/
+venv/
+env/
+.afrah-photo-312/
+.afrah-studio5/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secrets
+.env
+.env.*
+*.key
+credentials.json
+secrets.json
+api_keys.txt
+
+# Dataset
+data/
+dataset/
+House_Room_Dataset/
+photos/
+images/
+archive.zip
+*.zip
+*.rar
+
+# Machine learning
+models/
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Private project information
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+Afrah-*.json
+
+# Generated files
+generated_images/
+uploads/
+reports/
+reel_output/
+
+# Backups
+.afrah-backups/
+update_studio.py
+*.bak
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Deployment
+.vercel/
+
+# Operating system
+Thumbs.db
+desktop.ini
+.DS_Store
